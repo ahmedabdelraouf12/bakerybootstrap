@@ -1,0 +1,70 @@
+/* Fonts- openSans-Raleway */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: "Open Sans", sans-serif;
+  color: rgb(17, 17, 17);
+}
+h1,
+h2 {
+  font-family: "Raleway", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: rgb(17, 17, 17);
+}
+
+nav .container > a {
+  width: 136px;
+  cursor: pointer;
+}
+
+nav {
+  .container {
+    .logo {
+      transform: translateX(-120px);
+      @media (max-width: 992px) {
+        transform: translateX(0);
+      }
+      @media (max-width: 1439px) {
+        transform: translateX(-70px);
+      }
+
+    }
+    ul {
+      li {
+        a:hover {
+          color: rgb(226, 120, 26);
+          transition: 0.3s;
+        }
+        .active {
+          color: rgb(226, 120, 26);
+        }
+      }
+    }
+  }
+}
+nav .container .icons svg {
+  cursor: pointer;
+}
+nav .container .icons img {
+  cursor: pointer;
+  width: 28px;
+}
+
+
+
+/* product-section */
+.productsection{
+      background-color: rgb(232, 178, 132);
+      img{
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+      }
+}
+

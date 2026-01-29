@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakery</title>
+
+    <!--   bootstrap v-5.3.8    -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!--stylesheet -->
+    <link rel="stylesheet" href="./Style/index.css" />
+  </head>
+  <body>
+    <nav class="py-4">
+      <!-- OffCanvas  -->
+
+      <div
+        class="offcanvas offcanvas-start"
+        tabindex="-1"
+        id="offcanvasExample"
+        aria-labelledby="offcanvasExampleLabel"
+      >
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="offcanvas-body">
+          <div>
+            Some text as placeholder. In real life you can have the elements you
+            have chosen. Like, text, images, lists, etc.
+          </div>
+          <div class="dropdown mt-3">
+            <button
+              class="btn btn-secondary dropdown-toggle"
+              type="button"
+              data-bs-toggle="dropdown"
+            >
+              Dropdown button
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div
+        class="container d-flex justify-content-between align-items-center gap-3 gap-lg-0 flex-column flex-lg-row"
+      >
+        <ul class="mb-0 list-unstyled gap-4 d-none d-lg-flex">
+          <li class="text-uppercase fw-bold">
+            <a class="active" href=""> Bakery</a>
+          </li>
+          <li class="text-uppercase fw-bold"><a href=""> About Us</a></li>
+          <li class="text-uppercase fw-bold"><a href=""> Our Bread</a></li>
+          <li class="text-uppercase fw-bold"><a href=""> Contact</a></li>
+        </ul>
+
+        <a href="./index.html">
+          <img class="col-12 logo" src="./Imeges/bakery-logo-2.png" alt="" />
+        </a>
+        <div
+          class="icons col-12 col-lg-auto  justify-content-between d-flex gap-3 gap-md-5 align-items-center flex-row-reverse flex-md-row"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+          >
+            <path
+              fill="currentColor"
+              d="M9.5 16q-2.725 0-4.612-1.888T3 9.5t1.888-4.612T9.5 3t4.613 1.888T16 9.5q0 1.1-.35 2.075T14.7 13.3l5.6 5.6q.275.275.275.7t-.275.7t-.7.275t-.7-.275l-5.6-5.6q-.75.6-1.725.95T9.5 16m0-2q1.875 0 3.188-1.312T14 9.5t-1.312-3.187T9.5 5T6.313 6.313T5 9.5t1.313 3.188T9.5 14"
+            />
+          </svg>
+          <ul class="mb-0 list-unstyled gap-4 d-none d-md-flex d-lg-none">
+            <li class="text-uppercase fw-bold">
+              <a class="active" href=""> Bakery</a>
+            </li>
+            <li class="text-uppercase fw-bold"><a href=""> About Us</a></li>
+            <li class="text-uppercase fw-bold"><a href=""> Our Bread</a></li>
+            <li class="text-uppercase fw-bold"><a href=""> Contact</a></li>
+          </ul>
+          <svg
+            class="d-flex d-md-none"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasExample"
+            aria-controls="offcanvasExample"
+          >
+            <path
+              fill="currentColor"
+              d="M3 8h18a1 1 0 0 0 0-2H3a1 1 0 0 0 0 2m18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2m0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2"
+            />
+          </svg>
+          <a href="#"> <img src="./Imeges/Cart.png" alt="" /> </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Cart  -->
+
+    <section class="productsection py-5">
+      <h2 class="h1 text-center fw-bold py-5">OUR Bread</h2>
+      <div class="container">
+        <div class="row gx-3 gy-3">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ourProduct d-flex flex-column gap-5 bg-white p-4">
+              <img class="w-100" src="./Imeges/croissant.jpg" alt="" />
+              <div class="content d-flex flex-column align-items-start gap-3">
+                <h2>Traditional Croissant</h2>
+                <span>$2.50</span>
+                <p>
+                  Flaky, buttery pastry with a tender, airy crumb. Made from our
+                  signature levain sourdough and crafted over a 48-hour
+                  fermentation
+                </p>
+                <button
+                  class="btn btn-dark text-uppercase fw-bold rounded-pill px-4"
+                >
+                  ADD To Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ourProduct d-flex flex-column gap-5 bg-white p-4">
+              <img class="w-100" src="./Imeges/croissant.jpg" alt="" />
+              <div class="content d-flex flex-column align-items-start gap-3">
+                <h2>Traditional Croissant</h2>
+                <span>$2.50</span>
+                <p>
+                  Flaky, buttery pastry with a tender, airy crumb. Made from our
+                  signature levain sourdough and crafted over a 48-hour
+                  fermentation
+                </p>
+                <button
+                  class="btn btn-dark text-uppercase fw-bold rounded-pill px-4"
+                >
+                  ADD To Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ourProduct d-flex flex-column gap-5 bg-white p-4">
+              <img class="w-100" src="./Imeges/croissant.jpg" alt="" />
+              <div class="content d-flex flex-column align-items-start gap-3">
+                <h2>Traditional Croissant</h2>
+                <span>$2.50</span>
+                <p>
+                  Flaky, buttery pastry with a tender, airy crumb. Made from our
+                  signature levain sourdough and crafted over a 48-hour
+                  fermentation
+                </p>
+                <button
+                  class="btn btn-dark text-uppercase fw-bold rounded-pill px-4"
+                >
+                  ADD To Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ourProduct d-flex flex-column gap-5 bg-white p-4">
+              <img class="w-100" src="./Imeges/croissant.jpg" alt="" />
+              <div class="content d-flex flex-column align-items-start gap-3">
+                <h2>Traditional Croissant</h2>
+                <span>$2.50</span>
+                <p>
+                  Flaky, buttery pastry with a tender, airy crumb. Made from our
+                  signature levain sourdough and crafted over a 48-hour
+                  fermentation
+                </p>
+                <button
+                  class="btn btn-dark text-uppercase fw-bold rounded-pill px-4"
+                >
+                  ADD To Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ourProduct d-flex flex-column gap-5 bg-white p-4">
+              <img class="w-100" src="./Imeges/croissant.jpg" alt="" />
+              <div class="content d-flex flex-column align-items-start gap-3">
+                <h2>Traditional Croissant</h2>
+                <span>$2.50</span>
+                <p>
+                  Flaky, buttery pastry with a tender, airy crumb. Made from our
+                  signature levain sourdough and crafted over a 48-hour
+                  fermentation
+                </p>
+                <button
+                  class="btn btn-dark text-uppercase fw-bold rounded-pill px-4"
+                >
+                  ADD To Cart
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="ourProduct d-flex flex-column gap-5 bg-white p-4">
+              <img class="w-100" src="./Imeges/croissant.jpg" alt="" />
+              <div class="content d-flex flex-column align-items-start gap-3">
+                <h2>Traditional Croissant</h2>
+                <span>$2.50</span>
+                <p>
+                  Flaky, buttery pastry with a tender, airy crumb. Made from our
+                  signature levain sourdough and crafted over a 48-hour
+                  fermentation
+                </p>
+                <button
+                  class="btn btn-dark text-uppercase fw-bold rounded-pill px-4"
+                >
+                  ADD To Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---bootstrap v-5.3.8-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
